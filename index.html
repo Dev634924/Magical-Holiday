@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registration Cleaner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Skyworth Registration Cleaner</h2>
+
+    <input type="file" id="upload" accept=".xlsx" />
+    
+    <div class="button-group">
+      <button onclick="processExcel()">Remove Duplicates</button>
+      <button onclick="clearAll()">Clear</button>
+    </div>
+
+    <p id="result"></p>
+
+    <table id="table"></table>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
